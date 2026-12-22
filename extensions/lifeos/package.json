@@ -1,0 +1,9 @@
+{
+  "name": "lifeos",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "LifeOS tools and guards for pi: Skill, Agent, the plugin guards, the ISA status chip",
+  "pi": { "extensions": ["./index.ts"] },
+  "scripts": { "test": "bun test" }
+}

@@ -1,0 +1,16 @@
+THIRD-PARTY NOTICES AND ATTRIBUTION
+
+piOS is licensed under the MIT License (see LICENSE).
+
+This repository incorporates or adapts work under compatible permissive licenses:
+
+1. pi-polish (packages/pi-polish/)
+   Original tool-row formatting extension, MIT License (see packages/pi-polish/LICENSE).
+
+2. Upstream LifeOS Compatibility
+   piOS is an independent Pi package designed to interoperate read only with stock
+   upstream LifeOS installs (~/.claude). No upstream LifeOS runtime code or private
+   USER data is copied into this repository.
+
+3. Pi Coding Agent Host Packages
+   Declared as peerDependencies only and supplied at runtime by the Pi coding agent.

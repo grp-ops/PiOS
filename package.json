@@ -1,0 +1,63 @@
+{
+  "name": "pios",
+  "version": "0.1.0",
+  "type": "module",
+  "license": "MIT",
+  "description": "Clean Pi package addon for stock upstream LifeOS installs with an in-process adapter, safety guards, RichFormat, footer, and portable subagents.",
+  "keywords": [
+    "pi-package",
+    "lifeos",
+    "pi-coding-agent"
+  ],
+  "bin": {
+    "pios": "./bin/pios.ts"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions/lifeos/index.ts",
+      "./extensions/RichFormat/index.ts",
+      "./extensions/PiFooter.ts",
+      "./extensions/Bg.ts",
+      "./extensions/Chrome.ts",
+      "./extensions/ContextLinks.ts",
+      "./extensions/NoEmdash.ts",
+      "./extensions/ProcessGuard.hook.ts",
+      "./extensions/ask/index.ts",
+      "./extensions/cell/index.ts",
+      "./extensions/subagents/index.ts",
+      "./extensions/web-access/index.ts",
+      "./packages/pi-polish/extensions/tools.ts"
+    ],
+    "prompts": [
+      "./prompts/*.md"
+    ],
+    "themes": [
+      "./themes/*.json"
+    ]
+  },
+  "dependencies": {
+    "@shikijs/langs": "4.5.0",
+    "@shikijs/themes": "4.5.0",
+    "diff": "9.0.0",
+    "htmlparser2": "^12.0.0",
+    "shiki": "4.5.0",
+    "turndown": "^7.2.4"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-agent-core": "*",
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*",
+    "typebox": "*"
+  },
+  "devDependencies": {
+    "@types/bun": "*"
+  },
+  "scripts": {
+    "links": "P=$(dirname \"$(dirname \"$(dirname \"$(realpath \"$(command -v pi)\")\")\")\"); mkdir -p node_modules/@earendil-works && ln -sfn \"$P\" node_modules/@earendil-works/pi-coding-agent && ln -sfn \"$P/node_modules/@earendil-works/pi-tui\" node_modules/@earendil-works/pi-tui && ln -sfn \"$P/node_modules/@earendil-works/pi-ai\" node_modules/@earendil-works/pi-ai && ln -sfn \"$P/node_modules/@earendil-works/pi-agent-core\" node_modules/@earendil-works/pi-agent-core && ln -sfn \"$P/node_modules/typebox\" node_modules/typebox",
+    "doctor": "bun bin/pios.ts --doctor",
+    "typecheck": "bunx tsc -p tsconfig.json --noEmit --pretty false",
+    "test": "bun test",
+    "leak-scan": "bun scripts/leak-scan.ts --all-history"
+  }
+}

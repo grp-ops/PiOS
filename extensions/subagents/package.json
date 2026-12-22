@@ -1,0 +1,61 @@
+{
+  "name": "@lifeos/pi-extension-subagents",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "keywords": [
+    "pi-package"
+  ],
+  "files": [
+    "**/*.ts",
+    "**/*.md",
+    "config.json.example",
+    "plugin/**/*"
+  ],
+  "scripts": {
+    "test": "bun test tests/subagents.test.ts tests/herdr-backend.test.ts tests/model-roles.test.ts",
+    "test:integration": "bun test tests/integration/herdr-surface.test.ts",
+    "check": "bun test tests/subagents.test.ts tests/herdr-backend.test.ts tests/model-roles.test.ts"
+  },
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*",
+    "typebox": "*"
+  },
+  "piExtension": {
+    "id": "subagents",
+    "environment": [
+      "HERDR_ENV",
+      "HERDR_PANE_ID",
+      "HERDR_WORKSPACE_ID",
+      "PI_CODING_AGENT_DIR",
+      "PI_SUBAGENT_AGENT",
+      "PI_SUBAGENT_ALLOWED",
+      "PI_SUBAGENT_AUTO_EXIT",
+      "PI_SUBAGENT_SHELL_READY_DELAY_MS",
+      "PI_SUBAGENT_VOICE_ID",
+      "PI_SUBAGENT_COLOR"
+    ],
+    "state": [
+      "Pi session artifacts",
+      "subagent session loadout sidecars",
+      "Herdr child panes"
+    ],
+    "commands": [
+      "/subagent"
+    ],
+    "services": [
+      "Herdr CLI"
+    ],
+    "assets": [
+      "agents",
+      "config.json.example",
+      "plugin"
+    ]
+  }
+}

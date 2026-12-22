@@ -1,0 +1,42 @@
+{
+  "name": "@lifeos/pi-extension-cell",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "keywords": [
+    "pi-package"
+  ],
+  "files": [
+    "**/*.ts",
+    "**/*.md"
+  ],
+  "scripts": {
+    "test": "bun test tests lib",
+    "check": "bun test tests lib"
+  },
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "piExtension": {
+    "id": "cell",
+    "environment": [
+      "PI_AGENT_DIR",
+      "LIFE_DIR",
+      "LIFEOS_V1_DIR"
+    ],
+    "state": [
+      "memory/security/cell-log.jsonl",
+      "cloak.json"
+    ],
+    "commands": [
+      "cloak-status"
+    ],
+    "services": [],
+    "assets": []
+  }
+}

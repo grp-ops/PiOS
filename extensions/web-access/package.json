@@ -1,0 +1,50 @@
+{
+  "name": "@lifeos/pi-extension-web-access",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "keywords": [
+    "pi-package"
+  ],
+  "files": [
+    "**/*.ts",
+    "**/*.md"
+  ],
+  "scripts": {
+    "test": "bun test tests",
+    "check": "bun test tests"
+  },
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*",
+    "typebox": "*"
+  },
+  "piExtension": {
+    "id": "web-access",
+    "environment": [
+      "OPENCODE_WEBSEARCH_PROVIDER",
+      "OPENCODE_ENABLE_EXA",
+      "OPENCODE_ENABLE_PARALLEL",
+      "OPENCODE_EXPERIMENTAL_PARALLEL",
+      "EXA_API_KEY",
+      "PARALLEL_API_KEY"
+    ],
+    "state": [],
+    "commands": [],
+    "services": [
+      "optional Exa MCP",
+      "optional Parallel MCP",
+      "requested HTTP/HTTPS origins"
+    ],
+    "assets": []
+  },
+  "dependencies": {
+    "htmlparser2": "^12.0.0",
+    "turndown": "^7.2.4"
+  }
+}

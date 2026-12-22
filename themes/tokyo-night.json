@@ -1,0 +1,69 @@
+{
+  "$schema": "https://raw.githubusercontent.com/badlogic/pi-mono/main/packages/coding-agent/src/modes/interactive/theme/theme-schema.json",
+  "name": "tokyo-night",
+  "vars": {},
+  "colors": {
+    "accent": "#7dcfff",
+    "border": "#3b4261",
+    "borderAccent": "#7aa2f7",
+    "borderMuted": "#292e42",
+    "success": "#9ece6a",
+    "error": "#f7768e",
+    "warning": "#e0af68",
+    "muted": "#565f89",
+    "dim": "#414868",
+    "text": "#c0caf5",
+    "thinkingText": "#565f89",
+
+    "selectedBg": "#28344a",
+    "userMessageBg": "#1f2335",
+    "userMessageText": "#c0caf5",
+    "customMessageBg": "#1f2335",
+    "customMessageText": "#c0caf5",
+    "customMessageLabel": "#7dcfff",
+    "toolPendingBg": "#1a1e2e",
+    "toolSuccessBg": "#19281e",
+    "toolErrorBg": "#28191e",
+    "toolTitle": "#7aa2f7",
+    "toolOutput": "#a9b1d6",
+
+    "mdHeading": "#bb9af7",
+    "mdLink": "#7aa2f7",
+    "mdLinkUrl": "#565f89",
+    "mdCode": "#9ece6a",
+    "mdCodeBlock": "#c0caf5",
+    "mdCodeBlockBorder": "#3b4261",
+    "mdQuote": "#565f89",
+    "mdQuoteBorder": "#bb9af7",
+    "mdHr": "#3b4261",
+    "mdListBullet": "#7dcfff",
+
+    "toolDiffAdded": "#9ece6a",
+    "toolDiffRemoved": "#f7768e",
+    "toolDiffContext": "#565f89",
+
+    "syntaxComment": "#565f89",
+    "syntaxKeyword": "#bb9af7",
+    "syntaxFunction": "#7aa2f7",
+    "syntaxVariable": "#c0caf5",
+    "syntaxString": "#9ece6a",
+    "syntaxNumber": "#ff9e64",
+    "syntaxType": "#7dcfff",
+    "syntaxOperator": "#89ddff",
+    "syntaxPunctuation": "#a9b1d6",
+
+    "thinkingOff": "#414868",
+    "thinkingMinimal": "#565f89",
+    "thinkingLow": "#7aa2f7",
+    "thinkingMedium": "#7dcfff",
+    "thinkingHigh": "#bb9af7",
+    "thinkingXhigh": "#f7768e",
+
+    "bashMode": "#e0af68"
+  },
+  "export": {
+    "pageBg": "#1a1b26",
+    "cardBg": "#24283b",
+    "infoBg": "#1f2335"
+  }
+}

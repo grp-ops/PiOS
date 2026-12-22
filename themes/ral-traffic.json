@@ -1,0 +1,83 @@
+{
+  "$schema": "https://raw.githubusercontent.com/earendil-works/pi/main/packages/coding-agent/src/modes/interactive/theme/theme-schema.json",
+  "name": "ral-traffic",
+  "vars": {
+    "orange": "#FF7D00",
+    "yellow": "#FFD500",
+    "signal-green": "#008C00",
+    "signal-red": "#FF0000",
+    "bg-base": "#1A1A1C",
+    "bg-surface": "#222225",
+    "bg-elevated": "#2B2B2F",
+    "border-subtle": "#3A3A3E",
+    "border-muted": "#4A4A4E",
+    "text-dim": "#6A6A6E",
+    "text-muted": "#8A8A8E",
+    "text-body": "#AAAAAE",
+    "text-bright": "#D0D0D4"
+  },
+  "colors": {
+    "accent": "orange",
+    "border": "border-subtle",
+    "borderAccent": "orange",
+    "borderMuted": "border-muted",
+    "success": "signal-green",
+    "error": "signal-red",
+    "warning": "yellow",
+    "muted": "text-muted",
+    "dim": "text-dim",
+    "text": "text-body",
+    "thinkingText": "text-muted",
+
+    "selectedBg": "#2A2A2E",
+    "userMessageBg": "bg-surface",
+    "userMessageText": "text-bright",
+    "customMessageBg": "bg-surface",
+    "customMessageText": "text-body",
+    "customMessageLabel": "orange",
+    "toolPendingBg": "#1E1E20",
+    "toolSuccessBg": "#1E1E20",
+    "toolErrorBg": "#1E1E20",
+    "toolTitle": "orange",
+    "toolOutput": "text-body",
+
+    "mdHeading": "yellow",
+    "mdLink": "orange",
+    "mdLinkUrl": "text-muted",
+    "mdCode": "yellow",
+    "mdCodeBlock": "text-bright",
+    "mdCodeBlockBorder": "border-muted",
+    "mdQuote": "text-muted",
+    "mdQuoteBorder": "orange",
+    "mdHr": "border-muted",
+    "mdListBullet": "orange",
+
+    "toolDiffAdded": "signal-green",
+    "toolDiffRemoved": "signal-red",
+    "toolDiffContext": "text-muted",
+
+    "syntaxComment": "text-dim",
+    "syntaxKeyword": "orange",
+    "syntaxFunction": "yellow",
+    "syntaxVariable": "text-bright",
+    "syntaxString": "signal-green",
+    "syntaxNumber": "yellow",
+    "syntaxType": "orange",
+    "syntaxOperator": "orange",
+    "syntaxPunctuation": "text-muted",
+
+    "thinkingOff": "text-dim",
+    "thinkingMinimal": "border-muted",
+    "thinkingLow": "orange",
+    "thinkingMedium": "yellow",
+    "thinkingHigh": "signal-red",
+    "thinkingXhigh": "#FF4444",
+
+    "bashMode": "yellow"
+  },
+  "export": {
+    "pageBg": "#1A1A1C",
+    "cardBg": "#222225",
+    "infoBg": "#2B2B2F"
+  }
+}

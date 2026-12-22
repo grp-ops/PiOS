@@ -1,0 +1,10 @@
+node_modules/
+dist/
+state/
+.harness/
+*.log
+*.bak-*
+.DS_Store
+.ruff_cache/
+ISA.md
+extraction.md
